@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical"
+    android:background="@drawable/bg_input_rounded"
+    android:layout_marginBottom="8dp">
+
+    <TextView
+        android:id="@+id/tv_dia_semana"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Segunda"
+        android:textStyle="bold"
+        android:textColor="#4A403D"
+        android:textSize="16sp"/>
+
+    <CheckBox
+        android:id="@+id/cb_fechado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fechado"
+        android:layout_marginEnd="10dp"
+        android:textColor="#666"/>
+
+    <LinearLayout
+        android:id="@+id/layout_horarios"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <EditText
+            android:id="@+id/et_hora_inicio"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:hint="09:00"
+            android:inputType="time"
+            android:background="@android:drawable/edit_text"
+            android:textSize="14sp"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="às"
+            android:paddingHorizontal="8dp"
+            android:textColor="#888"/>
+
+        <EditText
+            android:id="@+id/et_hora_fim"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:hint="18:00"
+            android:inputType="time"
+            android:background="@android:drawable/edit_text"
+            android:textSize="14sp"
+            android:gravity="center"/>
+    </LinearLayout>
+
+</LinearLayout>

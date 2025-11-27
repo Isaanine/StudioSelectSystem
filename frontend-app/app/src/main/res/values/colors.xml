@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_rose">#EECBC4</color>      <color name="secondary_taupe">#8C7068</color>   <color name="text_dark">#4A403D</color>         <color name="background_cream">#FDFAF6</color>  <color name="white">#FFFFFF</color>
+
+    <color name="status_success">#78A87B</color>    <color name="status_error">#E57373</color>      <color name="status_warning">#E0AC69</color>    <color name="purple_200">#EECBC4</color>
+    <color name="purple_500">#8C7068</color>
+    <color name="purple_700">#4A403D</color>
+    <color name="teal_200">#E0AC69</color>
+    <color name="teal_700">#8C7068</color>
+    <color name="black">#000000</color>
+
+    <color name="material_dynamic_primary40">#8C7068</color>
+    <color name="material_dynamic_secondary40">#EECBC4</color>
+    <color name="material_dynamic_error40">#E57373</color>
+    <color name="material_dynamic_neutral90">#FDFAF6</color>
+    <color name="material_dynamic_neutral10">#4A403D</color>
+</resources>

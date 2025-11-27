@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:layout_marginHorizontal="4dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <View
+            android:id="@+id/view_status_border"
+            android:layout_width="6dp"
+            android:layout_height="match_parent"
+            android:background="#EECBC4" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:id="@+id/text_data_hora"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Data/Hora"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#4A403D"/>
+
+                <TextView
+                    android:id="@+id/text_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="STATUS"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="4dp"
+                    android:background="#F5F5F5"
+                    android:textColor="#666"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/text_servico_nome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Serviço"
+                android:textSize="15sp"
+                android:textColor="#4A403D"/>
+
+            <TextView
+                android:id="@+id/text_local_cliente"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Local/Cliente"
+                android:textSize="14sp"
+                android:textColor="#888888"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end">
+
+                <Button
+                    android:id="@+id/btn_confirmar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Confirmar"
+                    android:textSize="12sp"
+                    android:backgroundTint="#4CAF50"
+                    android:textColor="#FFFFFF"
+                    android:visibility="gone"
+                    android:layout_marginEnd="8dp"/>
+
+                <Button
+                    android:id="@+id/btn_concluir"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Concluir"
+                    android:textSize="12sp"
+                    android:backgroundTint="#2196F3"
+                    android:textColor="#FFFFFF"
+                    android:visibility="gone"
+                    android:layout_marginEnd="8dp"/>
+
+                <Button
+                    android:id="@+id/btn_cancelar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Cancelar"
+                    android:textSize="12sp"
+                    android:backgroundTint="#F44336"
+                    android:textColor="#FFFFFF"
+                    android:visibility="gone"/>
+
+                <Button
+                    android:id="@+id/btn_arquivar"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Arquivar"
+                    android:textSize="12sp"
+                    android:backgroundTint="#9E9E9E"
+                    android:textColor="#FFFFFF"
+                    android:visibility="gone"/>
+
+                <Button
+                    android:id="@+id/btn_acao_principal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:visibility="gone"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

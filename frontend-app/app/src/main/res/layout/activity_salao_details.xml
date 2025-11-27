@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FDFAF6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER PREMIUM -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <!-- Banner -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:background="#EECBC4" />
+
+            <!-- Avatar -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="100dp"
+                app:cardCornerRadius="55dp"
+                app:cardElevation="6dp">
+
+                <TextView
+                    android:id="@+id/text_avatar_initial"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:text="S"
+                    android:textSize="40sp"
+                    android:textStyle="bold"
+                    android:textColor="#8C7068"/>
+            </androidx.cardview.widget.CardView>
+        </RelativeLayout>
+
+        <!-- INFO DO SALÃO -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingHorizontal="32dp"
+            android:paddingBottom="32dp">
+
+            <TextView
+                android:id="@+id/text_detalhes_nome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nome do Salão"
+                android:fontFamily="serif"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#4A403D"
+                android:textAlignment="center"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ESPAÇO DE BELEZA"
+                android:textSize="12sp"
+                android:letterSpacing="0.15"
+                android:textColor="#8C7068"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- BIO (Dados do Banco) -->
+            <TextView
+                android:id="@+id/text_detalhes_bio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Carregando sobre..."
+                android:textAlignment="center"
+                android:lineSpacingExtra="4dp"
+                android:textStyle="italic"
+                android:textColor="#666666"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Localização -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_input_rounded"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/text_detalhes_endereco"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📍 Carregando endereço..."
+                    android:textAlignment="center"
+                    android:textColor="#4A403D"/>
+
+                <TextView
+                    android:id="@+id/text_detalhes_telefone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📞 (00) 0000-0000"
+                    android:layout_marginTop="8dp"
+                    android:textColor="#4A403D"/>
+            </LinearLayout>
+
+            <!-- Botão Instagram -->
+            <Button
+                android:id="@+id/btn_instagram"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:text="Ver Instagram"
+                android:paddingHorizontal="24dp"
+                android:backgroundTint="#E1306C"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="24dp"
+                android:visibility="gone"/>
+        </LinearLayout>
+
+        <!-- Título Serviços -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Menu de Serviços"
+            android:textSize="22sp"
+            android:fontFamily="serif"
+            android:textColor="#8C7068"
+            android:layout_marginStart="24dp"
+            android:layout_marginBottom="10dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view_servicos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:paddingHorizontal="16dp"
+            android:paddingBottom="40dp"/>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

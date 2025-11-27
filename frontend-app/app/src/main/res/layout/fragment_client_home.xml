@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FDFAF6">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Encontre seu Salão"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#4A403D"
+        android:fontFamily="serif"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/et_filtro_regiao"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Buscar por nome ou bairro..."
+        android:paddingStart="16dp"
+        android:background="@drawable/bg_input_rounded"
+        android:layout_marginBottom="16dp"
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:drawablePadding="12dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view_saloes"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>

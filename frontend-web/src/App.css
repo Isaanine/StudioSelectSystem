@@ -1,0 +1,510 @@
+/* src/index.css - DESIGN SYSTEM STUDIOSELECT (FINAL) */
+
+/* --- 1. IMPORTAÇÃO DE FONTES --- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* --- 2. VARIÁVEIS E TEMA --- */
+:root {
+  /* Paleta Principal */
+  --color-primary: #eecbc4;   /* Rosé Pastel */
+  --color-secondary: #8c7068; /* Taupe Elegante */
+  --color-accent: #d4a59a;    /* Terracota suave */
+  
+  /* Textos e Fundos */
+  --color-text: #4a403d;      /* Cinza Quente */
+  --color-bg: #fdfaf6;        /* Creme Suave */
+  --color-white: #ffffff;
+  
+  /* Status */
+  --color-success: #78a87b;   
+  --color-danger: #e57373;
+  --color-warning: #e0ac69;
+  
+  /* Sombras e Bordas */
+  --shadow-card: 0 10px 30px rgba(140, 112, 104, 0.08);
+  --shadow-hover: 0 15px 35px rgba(140, 112, 104, 0.12);
+  --radius-card: 20px;
+  --radius-btn: 50px;
+}
+
+/* --- 3. ESTILOS BASE --- */
+body {
+  margin: 0; padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Playfair Display', serif;
+  color: var(--color-text);
+  margin-top: 0;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+a { text-decoration: none; color: inherit; transition: 0.3s; }
+button { outline: none; cursor: pointer; font-family: 'Poppins', sans-serif; }
+
+/* Layout Principal */
+.app-container { display: flex; flex-direction: column; min-height: 100vh; }
+.main-content { max-width: 1100px; margin: 0 auto; padding: 40px 20px; width: 100%; box-sizing: border-box; }
+
+/* --- 4. HEADER --- */
+.app-header {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding: 10px 0;
+    position: sticky; top: 0; z-index: 1000;
+}
+
+.header-nav { display: flex; justify-content: space-between; align-items: center; }
+
+/* Logo */
+.header-logo-img { height: 45px; width: auto; object-fit: contain; margin-right: 12px; }
+.header-brand-text { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; line-height: 1.1; }
+.brand-name { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 500; letter-spacing: 0.5px; margin: 0; }
+.brand-subtitle { font-family: 'Poppins', sans-serif; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 2px; color: var(--color-secondary); font-weight: 500; margin-top: -2px; }
+
+/* Navegação */
+.nav-links { display: flex; align-items: center; gap: 20px; }
+.nav-link { color: #666; font-size: 0.9rem; font-weight: 500; background: none; border: none; transition: color 0.3s; }
+.nav-link:hover { color: var(--color-primary); }
+.profile-link { color: var(--color-primary) !important; display: flex; align-items: center; gap: 8px; }
+.user-icon { background-color: var(--color-bg); padding: 6px; border-radius: 50%; font-size: 1.1rem; }
+.logout-btn { color: var(--color-text); }
+.logout-btn:hover { color: var(--color-danger); }
+
+.highlight-btn {
+    border: 1px solid var(--color-primary); padding: 6px 18px; border-radius: 20px; color: var(--color-primary);
+}
+.highlight-btn:hover { background-color: var(--color-primary); color: white; }
+
+/* --- 5. COMPONENTES UI (Inputs & Botões Gerais) --- */
+input, textarea {
+    width: 100%; padding: 12px 18px; margin: 10px 0;
+    border: 1px solid #e6e1df; background-color: #fff; border-radius: 12px;
+    font-family: 'Poppins', sans-serif; font-size: 0.95rem; transition: all 0.3s ease; box-sizing: border-box;
+}
+input:focus, textarea:focus { outline: none; border-color: var(--color-primary); box-shadow: 0 0 0 3px rgba(238, 203, 196, 0.2); }
+
+.btn-details, .auth-form button[type="submit"], .btn-confirm-agendamento {
+    background-color: var(--color-secondary); color: var(--color-white);
+    border: none; padding: 12px 25px; font-weight: 600;
+    border-radius: var(--radius-btn); box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); transition: all 0.3s;
+}
+.btn-details:hover, .auth-form button[type="submit"]:hover { background-color: var(--color-text); transform: translateY(-2px); }
+
+/* --- 6. HOME (HERO & LISTAGEM) --- */
+.hero-section {
+    background: linear-gradient(135deg, #fdfbf9 0%, #f7ece9 100%);
+    padding: 100px 20px; text-align: center; border-radius: 0 0 50% 50% / 40px;
+    position: relative; overflow: hidden; margin-bottom: 60px;
+}
+.hero-content { position: relative; z-index: 2; }
+.hero-content h2 { font-size: 3.5rem; margin-bottom: 20px; }
+.hero-content p { font-size: 1.1rem; color: var(--color-secondary); max-width: 600px; margin: 0 auto; }
+
+/* Barra de Busca na Home */
+.search-container { margin-top: -40px; margin-bottom: 60px; display: flex; justify-content: center; padding: 0 20px; position: relative; z-index: 10; }
+.search-box { background: white; padding: 5px 20px; border-radius: 50px; box-shadow: 0 10px 30px rgba(140, 112, 104, 0.15); display: flex; align-items: center; width: 100%; max-width: 600px; border: 1px solid rgba(0,0,0,0.02); }
+.search-input { border: none !important; padding: 12px !important; font-size: 1.1rem !important; margin: 0 !important; flex: 1; box-shadow: none !important; }
+.search-icon { font-size: 1.5rem; margin-right: 10px; color: var(--color-secondary); }
+
+/* Features Section */
+.features-section { display: flex; justify-content: center; gap: 40px; margin-bottom: 80px; flex-wrap: wrap; text-align: center; }
+.feature-item { max-width: 250px; }
+.feature-icon { font-size: 2.5rem; margin-bottom: 15px; background: #fff; width: 70px; height: 70px; line-height: 70px; border-radius: 50%; box-shadow: var(--shadow-soft); color: var(--color-primary); margin: 0 auto 15px; }
+.feature-item h4 { font-size: 1.1rem; margin-bottom: 8px; }
+.feature-item p { font-size: 0.9rem; color: #888; }
+
+.salon-list-header { text-align: center; margin-bottom: 40px; }
+.salon-cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; }
+
+.salon-card {
+    background: var(--color-white); padding: 35px; border-radius: var(--radius-card); text-align: center;
+    box-shadow: var(--shadow-card); transition: all 0.3s; border: 1px solid transparent;
+}
+.salon-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); border-color: var(--color-primary); }
+.salon-card h3 { font-size: 1.5rem; margin-bottom: 8px; }
+
+/* --- 7. DETALHES DO SALÃO --- */
+.salon-details-container {
+    background: #fff; padding: 50px; border-radius: 20px; box-shadow: var(--shadow-card); margin-top: -30px;
+}
+.salon-details-container h2 { text-align: center; font-size: 2.5rem; color: var(--color-text); }
+.service-list { display: flex; flex-direction: column; gap: 25px; margin-top: 30px; }
+
+.service-card {
+    background-color: #fff; padding: 25px; border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); border: 1px solid #eee; transition: transform 0.3s;
+}
+.service-card:hover { transform: translateY(-3px); border-color: var(--color-accent); }
+.service-card h4 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 10px; color: var(--color-secondary); }
+
+/* Formulário Agendamento */
+.appointment-form-container {
+    background-color: #fdf7f5; border-radius: 15px; padding: 30px; margin-top: 20px;
+    text-align: center; border: 1px dashed var(--color-accent);
+}
+.appointment-form-container h4 { font-size: 1.3rem; color: var(--color-secondary); }
+.appointment-form-container p { text-transform: uppercase; letter-spacing: 1px; font-size: 0.9rem; color: var(--color-accent); }
+
+.appointment-form-container input[type="datetime-local"] { width: 100%; max-width: 300px; margin: 15px auto; text-align: center; border-radius: 50px; }
+.btn-confirm-agendamento {
+    background-color: var(--color-primary); width: 100%; max-width: 300px; text-transform: uppercase; letter-spacing: 1px;
+}
+
+/* --- 8. DASHBOARD (Filtros e Cards) --- */
+.dashboard-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+.btn-tool {
+    background: #fff; color: var(--color-secondary); border: 1px solid var(--color-secondary);
+    padding: 8px 15px; border-radius: 20px; font-weight: 500; transition: 0.3s;
+}
+.btn-tool:hover { background: var(--color-secondary); color: #fff; }
+
+.filter-bar {
+    background: #fff; padding: 20px; border-radius: 16px; margin-bottom: 30px;
+    display: flex; gap: 15px; align-items: center; flex-wrap: wrap;
+    box-shadow: var(--shadow-card); border: 1px solid #f0f0f0;
+}
+.filter-input { padding: 10px 20px; border-radius: 30px; flex: 1; min-width: 200px; margin: 0; }
+.btn-clear { background: none; border: none; color: #888; text-decoration: underline; font-size: 0.85rem; }
+
+.appointments-grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+
+.appointment-card {
+    background: #fff; border-radius: 16px; padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03); border-left: 6px solid #ddd; transition: transform 0.2s;
+}
+.appointment-card:hover { transform: translateY(-3px); }
+
+/* Cores de Status */
+.status-border-confirmado { border-left-color: var(--color-success); }
+.status-border-cancelado { border-left-color: var(--color-danger); }
+.status-border-realizado { border-left-color: var(--color-warning); }
+.status-border-arquivado { border-left-color: #999; opacity: 0.6; }
+
+.card-header { display: flex; justify-content: space-between; margin-bottom: 15px; border-bottom: 1px dashed #eee; padding-bottom: 10px; }
+.card-date { font-weight: 600; font-size: 1.1rem; }
+.status-badge {
+    font-size: 0.7rem; padding: 4px 10px; border-radius: 12px; font-weight: 700; text-transform: uppercase;
+}
+.badge-confirmado { background: #e8f5e9; color: #2e7d32; }
+.badge-cancelado { background: #ffebee; color: #c62828; }
+.badge-realizado { background: #fff3e0; color: #ef6c00; }
+.badge-arquivado { background: #f5f5f5; color: #616161; }
+
+.card-actions { display: flex; gap: 10px; margin-top: 20px; justify-content: flex-end; }
+.btn-action { padding: 8px 16px; border-radius: 20px; border: none; font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 5px; }
+.btn-concluir { background: var(--color-success); color: white; }
+.btn-cancelar { background: #fff; border: 1px solid var(--color-danger); color: var(--color-danger); }
+.btn-arquivar { background: #eee; color: #666; width: 100%; justify-content: center; }
+
+/* --- 9. PERFIL (Estilo Card Premium) --- */
+.profile-container { display: flex; justify-content: center; padding-top: 20px; }
+
+.profile-card {
+    background: var(--color-white); width: 100%; max-width: 650px;
+    border-radius: var(--radius-card); padding: 50px;
+    box-shadow: var(--shadow-card); border: 1px solid rgba(255,255,255,1);
+}
+
+.profile-header { text-align: center; margin-bottom: 40px; }
+.avatar-circle {
+    width: 100px; height: 100px;
+    background: linear-gradient(135deg, #ffd1c9 0%, #eecbc4 100%);
+    color: var(--color-white); font-family: 'Playfair Display', serif; font-size: 3rem;
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 15px; border: 4px solid #fff; box-shadow: 0 8px 20px rgba(238, 203, 196, 0.6);
+}
+.profile-header h2 { font-size: 2rem; margin-bottom: 5px; }
+.profile-header span { color: #999; font-size: 0.9rem; }
+
+.section-title {
+    font-size: 1.1rem; color: var(--color-secondary); border-bottom: 2px solid #f3f0eb;
+    padding-bottom: 8px; margin-bottom: 20px; font-weight: 600;
+}
+.info-row {
+    display: flex; justify-content: space-between; margin-bottom: 15px;
+    border-bottom: 1px dashed #eee; padding-bottom: 8px;
+}
+.info-label { color: #aaa; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; }
+.info-value { color: var(--color-text); font-weight: 600; text-align: right; }
+
+.edit-form label { display: block; font-size: 0.85rem; color: var(--color-secondary); margin: 15px 0 5px; font-weight: 600; }
+.edit-form input { background: #fafafa; }
+
+.btn-primary {
+    background-color: var(--color-secondary); color: #fff; border: none;
+    padding: 12px 30px; border-radius: var(--radius-btn); font-weight: 600; width: 100%;
+}
+.btn-primary:hover { background-color: var(--color-text); transform: translateY(-2px); }
+
+.btn-outline {
+    background: transparent; border: 1px solid #ccc; color: #666;
+    padding: 12px 30px; border-radius: var(--radius-btn); font-weight: 600; width: 100%;
+}
+.btn-outline:hover { background: #f5f5f5; }
+
+.footer-actions { margin-top: 40px; display: flex; justify-content: center; gap: 20px; }
+
+/* --- 10. LOGIN / REGISTRO --- */
+.auth-form {
+    background-color: var(--color-white); padding: 50px; border-radius: 20px;
+    box-shadow: var(--shadow-card); max-width: 420px; margin: 60px auto; text-align: center;
+}
+.auth-form h2 { margin-bottom: 10px; color: var(--color-secondary); }
+.auth-form p { font-size: 0.9rem; color: #888; margin-bottom: 30px; }
+.info-message, .error-message { text-align: center; padding: 20px; margin-top: 20px; border-radius: 10px; background: #fff; }
+.error-message { color: var(--color-danger); background: #ffebee; }
+
+/* src/index.css - Melhorias SalonDetails */
+
+/* --- Novo Cabeçalho do Salão (Estilo Perfil) --- */
+.salon-header-wrapper {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+/* Efeito de Capa (Banner) */
+.salon-cover-bg {
+    height: 150px;
+    background: linear-gradient(120deg, var(--color-primary), #fff0eb);
+    border-radius: 20px 20px 0 0;
+    margin: -50px -50px 60px -50px; /* Compensa o padding do container pai */
+}
+
+.salon-avatar-large {
+    width: 120px;
+    height: 120px;
+    background-color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    font-family: 'Playfair Display', serif;
+    color: var(--color-secondary);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 80px; /* Posiciona metade dentro, metade fora do banner */
+    border: 5px solid #fff;
+}
+
+.salon-title-large {
+    font-size: 3rem;
+    color: var(--color-text);
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+/* --- Grid de Informações (Bio + Contato) --- */
+.salon-info-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr; /* Bio ocupa mais espaço que contato */
+    gap: 40px;
+    text-align: left;
+    margin-bottom: 50px;
+    background-color: #fafafa;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #eee;
+}
+
+@media (max-width: 768px) {
+    .salon-info-grid { grid-template-columns: 1fr; } /* Celular: Um embaixo do outro */
+}
+
+.info-column h4 {
+    font-size: 1.2rem;
+    color: var(--color-secondary);
+    border-bottom: 2px solid var(--color-primary);
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.bio-text {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.8;
+    font-style: italic;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 15px;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.contact-icon {
+    background-color: #fff;
+    width: 35px; height: 35px;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    font-size: 1.1rem;
+}
+
+/* Botão Instagram Melhorado */
+.btn-instagram-large {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); 
+    color: white;
+    border: none;
+    padding: 12px 0;
+    width: 100%;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(220, 39, 67, 0.25);
+    transition: transform 0.2s;
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    margin-top: 10px;
+}
+.btn-instagram-large:hover { transform: translateY(-2px); }
+
+/* src/index.css - Estilos Premium para SalonDetails */
+
+/* Wrapper do Cabeçalho (Cria o efeito de Banner) */
+.salon-header-wrapper {
+    position: relative;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+/* O Banner Colorido */
+.salon-cover-bg {
+    height: 180px;
+    background: linear-gradient(120deg, var(--color-primary), #fff0eb);
+    border-radius: 20px 20px 0 0;
+    margin: -50px -50px 0 -50px; /* Expande para cobrir o padding do card pai */
+}
+
+/* O Avatar Grande Flutuante */
+.salon-avatar-large {
+    width: 130px;
+    height: 130px;
+    background-color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    font-family: 'Playfair Display', serif;
+    color: var(--color-secondary);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border: 5px solid #fff;
+    
+    /* Posicionamento Absoluto para ficar "metade dentro, metade fora" */
+    position: absolute;
+    top: 110px; 
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Título e Subtítulo */
+.salon-title-large {
+    font-size: 3rem;
+    color: var(--color-text);
+    margin-top: 70px; /* Espaço para não bater no avatar */
+    margin-bottom: 5px;
+}
+
+.salon-subtitle {
+    color: var(--color-secondary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* --- Grid de Informações (Bio e Contato lado a lado) --- */
+.salon-info-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr; /* Bio ocupa mais espaço */
+    gap: 40px;
+    text-align: left;
+    margin: 40px 0;
+    background-color: #fafafa;
+    padding: 35px;
+    border-radius: 16px;
+    border: 1px solid #f0f0f0;
+}
+
+@media (max-width: 768px) {
+    .salon-info-grid { grid-template-columns: 1fr; gap: 30px; } /* Celular: Coluna única */
+}
+
+.info-column h4 {
+    font-size: 1.1rem;
+    color: var(--color-text);
+    border-bottom: 2px solid var(--color-primary);
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+/* Estilização da Bio */
+.bio-text {
+    font-size: 1.05rem;
+    color: #666;
+    line-height: 1.8;
+    font-style: italic;
+    font-family: 'Playfair Display', serif; /* Fonte serifada para a bio ficar chique */
+}
+
+/* Estilização dos Contatos */
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.contact-icon {
+    background-color: #fff;
+    width: 35px; height: 35px;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+/* Botão Instagram Premium */
+.btn-instagram-large {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); 
+    color: white;
+    border: none;
+    padding: 14px 0;
+    width: 100%;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(220, 39, 67, 0.25);
+    transition: transform 0.2s;
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    margin-top: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+.btn-instagram-large:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(220, 39, 67, 0.35); }
+
+/* Ajuste na lista de serviços */
+.service-list { gap: 20px; }
+.service-card { padding: 30px; border-left: 5px solid var(--color-primary); }

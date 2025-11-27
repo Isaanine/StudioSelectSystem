@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FDFAF6"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Editar Perfil"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#4A403D"
+            android:fontFamily="serif"
+            android:layout_marginBottom="24dp"/>
+
+        <EditText
+            android:id="@+id/et_edit_nome"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input_rounded"
+            android:hint="Nome Completo"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/et_edit_telefone"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input_rounded"
+            android:hint="Telefone"
+            android:inputType="phone"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/et_edit_instagram"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input_rounded"
+            android:hint="Instagram (ex: @salao)"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/et_edit_endereco"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input_rounded"
+            android:hint="Endereço Completo"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/et_edit_bairro"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input_rounded"
+            android:hint="Bairro / Região"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/et_edit_bio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_input_rounded"
+            android:hint="Bio / Descrição do Salão"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:gravity="top|start"
+            android:padding="12dp"
+            android:layout_marginBottom="32dp"/>
+
+        <android.widget.Button
+            android:id="@+id/btn_save_profile"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Salvar Alterações"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_primary_rounded"/>
+
+    </LinearLayout>
+</ScrollView>

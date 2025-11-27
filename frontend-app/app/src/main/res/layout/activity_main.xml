@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#FDFAF6">
+
+    <ImageView
+        android:id="@+id/img_logo_login"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@drawable/logosimb"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="Logo StudioSelect" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AGENDAMENTO EXCLUSIVO"
+        android:textSize="12sp"
+        android:letterSpacing="0.2"
+        android:textColor="#8C7068"
+        android:layout_marginBottom="60dp"/>
+
+    <EditText
+        android:id="@+id/email_edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@drawable/bg_input_rounded"
+        android:hint="Email"
+        android:paddingStart="20dp"
+        android:inputType="textEmailAddress"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/password_edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@drawable/bg_input_rounded"
+        android:hint="Senha"
+        android:paddingStart="20dp"
+        android:inputType="textPassword"
+        android:layout_marginBottom="32dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/login_button"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Entrar"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/btn_primary_rounded"
+        android:textStyle="bold"
+        android:textSize="16sp"/>
+
+</LinearLayout>

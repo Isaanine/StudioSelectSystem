@@ -1,0 +1,433 @@
+/* src/index.css - Estilo Global StudioJoy */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap');
+
+/* Variáveis de Cores */
+:root {
+  --color-primary: #FFDAB9; /* Soft Peach / Pêssego */
+  --color-secondary: #F4C2C2; /* Soft Pink / Rosa Suave */
+  --color-accent: #B0C4DE; /* Light Steel Blue (para contraste suave) */
+  --color-text: #4a4a4a; /* Cinza escuro elegante */
+  --color-background: #FAF0E6; /* Creamy Beige */
+  --color-white: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-background);
+  min-height: 100vh;
+}
+
+/* Tipografia */
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  color: var(--color-text);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.app-header {
+  text-align: center;
+  padding: 20px 0;
+  background-color: var(--color-white);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Containers Centrais */
+.main-content {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Botões */
+.btn-details, .auth-form button {
+  background-color: var(--color-secondary);
+  color: var(--color-white);
+  border: none;
+  padding: 10px 25px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  border-radius: 5px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-details:hover, .auth-form button:hover {
+  background-color: var(--color-primary);
+}
+
+/* Formulários */
+.auth-form, .appointment-form-container {
+    background-color: var(--color-white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    max-width: 400px;
+    margin: 40px auto;
+}
+.auth-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* --- Estilo das Cards de Listagem (Salões) --- */
+.salon-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.salon-card {
+  background-color: var(--color-white);
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.salon-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+}
+
+.salon-card h3 {
+    color: var(--color-secondary);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+.hero-section {
+    /* Mantém cores e layout, mas adicionamos mais contraste */
+    background-color: var(--color-primary); 
+    padding: 80px 40px;
+    margin-bottom: 50px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    color: var(--color-text); /* MUDANÇA: Texto mais escuro para melhor visibilidade */
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.3); /* Contraste leve */
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: var(--color-text); /* MUDANÇA: Texto mais escuro para melhor visibilidade */
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+/* --- Container para Imagem (Placeholder) --- */
+.hero-image-placeholder {
+    width: 100%;
+    height: 300px; 
+    background-color: var(--color-secondary);
+    border-radius: 10px;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--color-white);
+    letter-spacing: 3px;
+    overflow: hidden; /* Para conter as animações */
+}
+
+/* --- Animações Sutis --- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+    0% { transform: translate(0, 0); }
+    50% { transform: translate(5px, 5px); }
+    100% { transform: translate(0, 0); }
+}
+
+/* Aplicando animação de fade-in nas cards */
+.salon-card {
+  animation: fadeIn 0.8s ease-out;
+  /* ... (Estilos existentes) ... */
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.05);
+}
+.salon-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--color-secondary); /* Borda suave no hover */
+}
+
+/* Desenho/Elemento de Estilo (simulando pétalas ou brilhos) */
+.styled-blob {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: var(--color-secondary);
+    opacity: 0.1;
+    border-radius: 40% 60% 70% 30% / 50% 50% 50% 50%;
+    animation: float 10s infinite ease-in-out;
+    z-index: 0;
+}
+/* src/index.css - Estilos para Dashboard */
+
+.dashboard-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.dashboard-container h2 {
+    text-align: center;
+    color: var(--color-text);
+    margin-bottom: 30px;
+}
+
+.appointments-grid {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.appointment-card {
+    background-color: var(--color-white);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid var(--color-secondary);
+    transition: all 0.2s;
+}
+
+.appointment-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.appointment-card h4 {
+    color: var(--color-text);
+    font-size: 1.3rem;
+    margin-top: 0;
+    font-weight: 500;
+}
+
+/* Cores de Status */
+.status-confirmado {
+    border-left-color: #5cb85c; /* Verde para confirmado */
+}
+.status-cancelado {
+    border-left-color: #d9534f; /* Vermelho para cancelado */
+    opacity: 0.7;
+}
+.status-realizado {
+    border-left-color: #f0ad4e; /* Amarelo/Laranja para realizado */
+}
+
+/* Botões de Ação */
+.btn-danger {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+.btn-danger:hover {
+    background-color: #c9302c;
+}
+
+/* src/index.css - Estilos Adicionais */
+
+.header-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0; /* Ajuste o padding para centralizar */
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espaçamento entre os links */
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--color-text);
+    padding: 5px 0;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: var(--color-secondary);
+}
+
+.logout-btn {
+    background: none;
+    border: none;
+    color: #d9534f; /* Cor vermelha para Sair */
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-family: 'Poppins', sans-serif;
+    transition: color 0.2s;
+}
+
+.logout-btn:hover {
+    color: #c9302c;
+}
+
+.profile-link {
+    font-weight: 500;
+    color: var(--color-primary) !important; /* Destaca o nome do perfil */
+    border-bottom: 2px solid var(--color-primary);
+}
+
+/* src/index.css - Estilos para SalonDetails */
+
+.salon-details-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.salon-details-container h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--color-primary); /* Destaque elegante */
+    margin-bottom: 5px;
+}
+
+.salon-details-container > p { /* Estilo para a especialidade */
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--color-text);
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.salon-details-container h3 {
+    text-align: center;
+    color: var(--color-secondary);
+    margin-top: 50px;
+    border-bottom: 2px solid var(--color-secondary);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Layout das Cards de Serviço */
+.service-list {
+    display: flex;
+    flex-direction: column; /* Lista vertical, mais organizada para serviços */
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.service-card {
+    background-color: var(--color-white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.service-card:hover {
+    transform: scale(1.01);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.service-card h4 {
+    color: var(--color-text);
+    font-size: 1.5rem;
+    margin: 0 0 10px;
+    border-bottom: 1px dashed var(--color-secondary);
+    padding-bottom: 5px;
+}
+
+.service-card p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
+
+.btn-agendar { /* Estilo do botão de agendamento dentro do formulário */
+    background-color: var(--color-primary);
+    color: white;
+    margin-top: 15px;
+}
+/* src/index.css - Estilos para AppointmentForm */
+
+.appointment-form-container {
+    background-color: var(--color-background); /* Fundo suave (Beige) */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--color-secondary); /* Borda suave de destaque */
+    margin-top: 20px;
+    text-align: center;
+}
+
+.appointment-form-container h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--color-text);
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.appointment-form-container p {
+    color: var(--color-secondary); /* Destaque na informação de preço/duração */
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.appointment-form-container input[type="datetime-local"] {
+    width: 85%;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border: 2px solid var(--color-secondary); /* Borda de destaque */
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.appointment-form-container input[type="datetime-local"]:focus {
+    border-color: var(--color-primary);
+    outline: none;
+}
+
+/* Botão de Confirmação */
+.btn-confirm-agendamento {
+    background-color: var(--color-secondary); /* Rosa Suave */
+    color: var(--color-white);
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px; /* Botão arredondado */
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.btn-confirm-agendamento:hover {
+    background-color: var(--color-primary); /* Pêssego no hover */
+    transform: translateY(-1px);
+}

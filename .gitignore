@@ -1,0 +1,22 @@
+# Dependências do Node.js (Back e Front)
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+
+# Variáveis de Ambiente e Chaves (SEGURANÇA)
+.env
+firebase-service-account.json
+google-services.json
+
+# Arquivos de Build do Android (São gigantes e recriáveis)
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.iml
+.idea/
+.DS_Store

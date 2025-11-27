@@ -1,0 +1,13 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="4dp">
+    <Button
+        android:id="@+id/slot_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/material_dynamic_neutral90"
+        android:textColor="@color/black"
+        android:text="09:00"
+        android:textSize="14sp"/>
+</LinearLayout>
